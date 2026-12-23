@@ -1,0 +1,39 @@
+
+AI TEXT SUMMARIZER - EVALUATION REPORT
+
+Model: DistilBART CNN 12-6
+Framework: Hugging Face Transformers
+Total test examples: 5
+
+RESULTS:
+
+1. Artificial Intelligence
+   Status: Accurate
+   Main facts preserved.
+
+2. Climate Change
+   Status: Accurate
+   Main facts preserved.
+
+3. Machine Learning
+   Status: Needs correction
+   Factual error: Supervised learning was confused
+   with unsupervised learning.
+
+4. Renewable Energy
+   Status: Accurate
+   Main facts preserved.
+
+5. Cybersecurity
+   Status: Accurate
+   Main facts preserved.
+
+CONCLUSION:
+
+The model successfully generated summaries for all
+five test documents. Four summaries were assessed
+as broadly accurate. One summary contained a
+factual error.
+
+Further evaluation and improvement are required
+to improve factual consistency.
